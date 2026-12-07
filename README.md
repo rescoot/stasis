@@ -1,3 +1,5 @@
+> This repository is archived. Development and store releases continue in [reunu/unustasis](https://github.com/reunu/unustasis).
+
 <img src='images/readme_logo.png' width='360'>
 
 ```
